@@ -1,0 +1,10 @@
+build/
+install/
+log/
+*.pyc
+__pycache__/
+*.egg-info/
+.DS_Store
+*.bag
+*.db3
+*.swp
